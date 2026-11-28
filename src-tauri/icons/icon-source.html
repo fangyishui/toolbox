@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<style>
+  html, body { margin: 0; padding: 0; width: 1024px; height: 1024px; overflow: hidden; }
+  /* 黑底圆角方块 + 白色「方」字 */
+  .icon {
+    width: 1024px; height: 1024px;
+    background: #000000;
+    border-radius: 220px;
+    display: flex; align-items: center; justify-content: center;
+    /* 渲染为位图图标，不涉及字体文件分发 */
+    font-family: "Microsoft YaHei", "微软雅黑", sans-serif;
+    font-weight: 900;
+    font-size: 640px;
+    color: #ffffff;
+    line-height: 1;
+    /* 视觉上汉字略偏上，微调居中 */
+    padding-bottom: 24px;
+    box-sizing: border-box;
+  }
+</style>
+</head>
+<body>
+  <div class="icon">方</div>
+</body>
+</html>
